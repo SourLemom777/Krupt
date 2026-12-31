@@ -1,0 +1,6 @@
+{
+  "name": "who Are — Babyl Engine",
+  "description": "A stark, high-contrast procedural WebGL 2 open-world dreamspace vertical slice built on raw Babyl Engine with off-thread terrain streaming, floating origin, and ACES monochrome lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
